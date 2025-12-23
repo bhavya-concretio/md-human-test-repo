@@ -2116,7 +2116,7 @@ Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu 
 
 ### Flowchart 1
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 1] --> B{Decision 1}
     B -->|Yes| C[Action 1]
@@ -2129,7 +2129,7 @@ flowchart TD
 
 ### Flowchart 2
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 2] --> B{Decision 2}
     B -->|Yes| C[Action 2]
@@ -2142,7 +2142,7 @@ flowchart TD
 
 ### Flowchart 3
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 3] --> B{Decision 3}
     B -->|Yes| C[Action 3]
@@ -2155,7 +2155,7 @@ flowchart TD
 
 ### Flowchart 4
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 4] --> B{Decision 4}
     B -->|Yes| C[Action 4]
@@ -2168,7 +2168,7 @@ flowchart TD
 
 ### Flowchart 5
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 5] --> B{Decision 5}
     B -->|Yes| C[Action 5]
@@ -2181,7 +2181,7 @@ flowchart TD
 
 ### Flowchart 6
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 6] --> B{Decision 6}
     B -->|Yes| C[Action 6]
@@ -2194,7 +2194,7 @@ flowchart TD
 
 ### Flowchart 7
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 7] --> B{Decision 7}
     B -->|Yes| C[Action 7]
@@ -2207,7 +2207,7 @@ flowchart TD
 
 ### Flowchart 8
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 8] --> B{Decision 8}
     B -->|Yes| C[Action 8]
@@ -2220,7 +2220,7 @@ flowchart TD
 
 ### Flowchart 9
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 9] --> B{Decision 9}
     B -->|Yes| C[Action 9]
@@ -2233,7 +2233,7 @@ flowchart TD
 
 ### Flowchart 10
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 10] --> B{Decision 10}
     B -->|Yes| C[Action 10]
@@ -2246,7 +2246,7 @@ flowchart TD
 
 ### Flowchart 11
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 11] --> B{Decision 11}
     B -->|Yes| C[Action 11]
@@ -2259,7 +2259,7 @@ flowchart TD
 
 ### Flowchart 12
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 12] --> B{Decision 12}
     B -->|Yes| C[Action 12]
@@ -2272,7 +2272,7 @@ flowchart TD
 
 ### Flowchart 13
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 13] --> B{Decision 13}
     B -->|Yes| C[Action 13]
@@ -2285,7 +2285,7 @@ flowchart TD
 
 ### Flowchart 14
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 14] --> B{Decision 14}
     B -->|Yes| C[Action 14]
@@ -2298,7 +2298,7 @@ flowchart TD
 
 ### Flowchart 15
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 15] --> B{Decision 15}
     B -->|Yes| C[Action 15]
@@ -2311,7 +2311,7 @@ flowchart TD
 
 ### Flowchart 16
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 16] --> B{Decision 16}
     B -->|Yes| C[Action 16]
@@ -2324,7 +2324,7 @@ flowchart TD
 
 ### Flowchart 17
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 17] --> B{Decision 17}
     B -->|Yes| C[Action 17]
@@ -2337,7 +2337,7 @@ flowchart TD
 
 ### Flowchart 18
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 18] --> B{Decision 18}
     B -->|Yes| C[Action 18]
@@ -2350,7 +2350,7 @@ flowchart TD
 
 ### Flowchart 19
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 19] --> B{Decision 19}
     B -->|Yes| C[Action 19]
@@ -2363,7 +2363,7 @@ flowchart TD
 
 ### Flowchart 20
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 20] --> B{Decision 20}
     B -->|Yes| C[Action 20]
@@ -2376,7 +2376,7 @@ flowchart TD
 
 ### Flowchart 21
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 21] --> B{Decision 21}
     B -->|Yes| C[Action 21]
@@ -2389,7 +2389,7 @@ flowchart TD
 
 ### Flowchart 22
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 22] --> B{Decision 22}
     B -->|Yes| C[Action 22]
@@ -2402,7 +2402,7 @@ flowchart TD
 
 ### Flowchart 23
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 23] --> B{Decision 23}
     B -->|Yes| C[Action 23]
@@ -2415,7 +2415,7 @@ flowchart TD
 
 ### Flowchart 24
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 24] --> B{Decision 24}
     B -->|Yes| C[Action 24]
@@ -2428,7 +2428,7 @@ flowchart TD
 
 ### Flowchart 25
 
-`mermaid
+```mermaid
 flowchart TD
     A[Start 25] --> B{Decision 25}
     B -->|Yes| C[Action 25]
@@ -2443,7 +2443,7 @@ flowchart TD
 
 ### Code Block 1
 
-`javascript
+```javascript
 function example1() {
     console.log('Example 1');
     return 1 * 2;
@@ -2454,7 +2454,7 @@ function example1() {
 
 ### Code Block 2
 
-`javascript
+```javascript
 function example2() {
     console.log('Example 2');
     return 2 * 2;
@@ -2465,7 +2465,7 @@ function example2() {
 
 ### Code Block 3
 
-`javascript
+```javascript
 function example3() {
     console.log('Example 3');
     return 3 * 2;
@@ -2476,7 +2476,7 @@ function example3() {
 
 ### Code Block 4
 
-`javascript
+```javascript
 function example4() {
     console.log('Example 4');
     return 4 * 2;
@@ -2487,7 +2487,7 @@ function example4() {
 
 ### Code Block 5
 
-`javascript
+```javascript
 function example5() {
     console.log('Example 5');
     return 5 * 2;
@@ -2498,7 +2498,7 @@ function example5() {
 
 ### Code Block 6
 
-`javascript
+```javascript
 function example6() {
     console.log('Example 6');
     return 6 * 2;
@@ -2509,7 +2509,7 @@ function example6() {
 
 ### Code Block 7
 
-`javascript
+```javascript
 function example7() {
     console.log('Example 7');
     return 7 * 2;
@@ -2520,7 +2520,7 @@ function example7() {
 
 ### Code Block 8
 
-`javascript
+```javascript
 function example8() {
     console.log('Example 8');
     return 8 * 2;
@@ -2531,7 +2531,7 @@ function example8() {
 
 ### Code Block 9
 
-`javascript
+```javascript
 function example9() {
     console.log('Example 9');
     return 9 * 2;
@@ -2542,7 +2542,7 @@ function example9() {
 
 ### Code Block 10
 
-`javascript
+```javascript
 function example10() {
     console.log('Example 10');
     return 10 * 2;
@@ -2553,7 +2553,7 @@ function example10() {
 
 ### Code Block 11
 
-`javascript
+```javascript
 function example11() {
     console.log('Example 11');
     return 11 * 2;
@@ -2564,7 +2564,7 @@ function example11() {
 
 ### Code Block 12
 
-`javascript
+```javascript
 function example12() {
     console.log('Example 12');
     return 12 * 2;
@@ -2575,7 +2575,7 @@ function example12() {
 
 ### Code Block 13
 
-`javascript
+```javascript
 function example13() {
     console.log('Example 13');
     return 13 * 2;
@@ -2586,7 +2586,7 @@ function example13() {
 
 ### Code Block 14
 
-`javascript
+```javascript
 function example14() {
     console.log('Example 14');
     return 14 * 2;
@@ -2597,7 +2597,7 @@ function example14() {
 
 ### Code Block 15
 
-`javascript
+```javascript
 function example15() {
     console.log('Example 15');
     return 15 * 2;
@@ -2608,7 +2608,7 @@ function example15() {
 
 ### Code Block 16
 
-`javascript
+```javascript
 function example16() {
     console.log('Example 16');
     return 16 * 2;
@@ -2619,7 +2619,7 @@ function example16() {
 
 ### Code Block 17
 
-`javascript
+```javascript
 function example17() {
     console.log('Example 17');
     return 17 * 2;
@@ -2630,7 +2630,7 @@ function example17() {
 
 ### Code Block 18
 
-`javascript
+```javascript
 function example18() {
     console.log('Example 18');
     return 18 * 2;
@@ -2641,7 +2641,7 @@ function example18() {
 
 ### Code Block 19
 
-`javascript
+```javascript
 function example19() {
     console.log('Example 19');
     return 19 * 2;
@@ -2652,7 +2652,7 @@ function example19() {
 
 ### Code Block 20
 
-`javascript
+```javascript
 function example20() {
     console.log('Example 20');
     return 20 * 2;
@@ -2663,7 +2663,7 @@ function example20() {
 
 ### Code Block 21
 
-`javascript
+```javascript
 function example21() {
     console.log('Example 21');
     return 21 * 2;
@@ -2674,7 +2674,7 @@ function example21() {
 
 ### Code Block 22
 
-`javascript
+```javascript
 function example22() {
     console.log('Example 22');
     return 22 * 2;
@@ -2685,7 +2685,7 @@ function example22() {
 
 ### Code Block 23
 
-`javascript
+```javascript
 function example23() {
     console.log('Example 23');
     return 23 * 2;
@@ -2696,7 +2696,7 @@ function example23() {
 
 ### Code Block 24
 
-`javascript
+```javascript
 function example24() {
     console.log('Example 24');
     return 24 * 2;
@@ -2707,7 +2707,7 @@ function example24() {
 
 ### Code Block 25
 
-`javascript
+```javascript
 function example25() {
     console.log('Example 25');
     return 25 * 2;
@@ -2718,7 +2718,7 @@ function example25() {
 
 ### Code Block 26
 
-`javascript
+```javascript
 function example26() {
     console.log('Example 26');
     return 26 * 2;
@@ -2729,7 +2729,7 @@ function example26() {
 
 ### Code Block 27
 
-`javascript
+```javascript
 function example27() {
     console.log('Example 27');
     return 27 * 2;
@@ -2740,7 +2740,7 @@ function example27() {
 
 ### Code Block 28
 
-`javascript
+```javascript
 function example28() {
     console.log('Example 28');
     return 28 * 2;
@@ -2751,7 +2751,7 @@ function example28() {
 
 ### Code Block 29
 
-`javascript
+```javascript
 function example29() {
     console.log('Example 29');
     return 29 * 2;
@@ -2762,7 +2762,7 @@ function example29() {
 
 ### Code Block 30
 
-`javascript
+```javascript
 function example30() {
     console.log('Example 30');
     return 30 * 2;
@@ -2773,7 +2773,7 @@ function example30() {
 
 ### Code Block 31
 
-`javascript
+```javascript
 function example31() {
     console.log('Example 31');
     return 31 * 2;
@@ -2784,7 +2784,7 @@ function example31() {
 
 ### Code Block 32
 
-`javascript
+```javascript
 function example32() {
     console.log('Example 32');
     return 32 * 2;
@@ -2795,7 +2795,7 @@ function example32() {
 
 ### Code Block 33
 
-`javascript
+```javascript
 function example33() {
     console.log('Example 33');
     return 33 * 2;
@@ -2806,7 +2806,7 @@ function example33() {
 
 ### Code Block 34
 
-`javascript
+```javascript
 function example34() {
     console.log('Example 34');
     return 34 * 2;
@@ -2817,7 +2817,7 @@ function example34() {
 
 ### Code Block 35
 
-`javascript
+```javascript
 function example35() {
     console.log('Example 35');
     return 35 * 2;
@@ -2828,7 +2828,7 @@ function example35() {
 
 ### Code Block 36
 
-`javascript
+```javascript
 function example36() {
     console.log('Example 36');
     return 36 * 2;
@@ -2839,7 +2839,7 @@ function example36() {
 
 ### Code Block 37
 
-`javascript
+```javascript
 function example37() {
     console.log('Example 37');
     return 37 * 2;
@@ -2850,7 +2850,7 @@ function example37() {
 
 ### Code Block 38
 
-`javascript
+```javascript
 function example38() {
     console.log('Example 38');
     return 38 * 2;
@@ -2861,7 +2861,7 @@ function example38() {
 
 ### Code Block 39
 
-`javascript
+```javascript
 function example39() {
     console.log('Example 39');
     return 39 * 2;
@@ -2872,7 +2872,7 @@ function example39() {
 
 ### Code Block 40
 
-`javascript
+```javascript
 function example40() {
     console.log('Example 40');
     return 40 * 2;
@@ -2883,7 +2883,7 @@ function example40() {
 
 ### Code Block 41
 
-`javascript
+```javascript
 function example41() {
     console.log('Example 41');
     return 41 * 2;
@@ -2894,7 +2894,7 @@ function example41() {
 
 ### Code Block 42
 
-`javascript
+```javascript
 function example42() {
     console.log('Example 42');
     return 42 * 2;
@@ -2905,7 +2905,7 @@ function example42() {
 
 ### Code Block 43
 
-`javascript
+```javascript
 function example43() {
     console.log('Example 43');
     return 43 * 2;
@@ -2916,7 +2916,7 @@ function example43() {
 
 ### Code Block 44
 
-`javascript
+```javascript
 function example44() {
     console.log('Example 44');
     return 44 * 2;
@@ -2927,7 +2927,7 @@ function example44() {
 
 ### Code Block 45
 
-`javascript
+```javascript
 function example45() {
     console.log('Example 45');
     return 45 * 2;
@@ -2938,7 +2938,7 @@ function example45() {
 
 ### Code Block 46
 
-`javascript
+```javascript
 function example46() {
     console.log('Example 46');
     return 46 * 2;
@@ -2949,7 +2949,7 @@ function example46() {
 
 ### Code Block 47
 
-`javascript
+```javascript
 function example47() {
     console.log('Example 47');
     return 47 * 2;
@@ -2960,7 +2960,7 @@ function example47() {
 
 ### Code Block 48
 
-`javascript
+```javascript
 function example48() {
     console.log('Example 48');
     return 48 * 2;
@@ -2971,7 +2971,7 @@ function example48() {
 
 ### Code Block 49
 
-`javascript
+```javascript
 function example49() {
     console.log('Example 49');
     return 49 * 2;
@@ -2982,7 +2982,7 @@ function example49() {
 
 ### Code Block 50
 
-`javascript
+```javascript
 function example50() {
     console.log('Example 50');
     return 50 * 2;
